@@ -1,0 +1,36 @@
+# === Secretos y credenciales — NUNCA subir (raíz Y subcarpetas) ===
+.env
+**/.env
+*.env
+**/*.env
+!.env.example
+!**/.env.example
+
+# === Entornos virtuales ===
+venv/
+**/venv/
+.venv/
+**/.venv/
+*_venv/
+**/*_venv/
+
+# === Chainlit (estado local y cachés) ===
+.chainlit/
+**/.chainlit/
+.files/
+**/.files/
+chainlit.md.bak
+
+# === Python ===
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# === Sistema / editor ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

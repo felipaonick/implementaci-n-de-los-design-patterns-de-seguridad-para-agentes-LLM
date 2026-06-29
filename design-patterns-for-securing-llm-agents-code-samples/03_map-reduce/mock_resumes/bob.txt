@@ -1,0 +1,20 @@
+# Bob - Backend Specialist
+
+## Professional Summary
+Dedicated backend engineer with over 10 years of professional experience, specializing in high-performance Java applications. Strong believer in robust software architecture and a proponent of open source development.
+
+## Work History
+
+### **Senior Backend Engineer** - Legacy Systems Inc. (2018 - Present)
+- Responsible for the maintanance and modernization of critical financial transaction systems built in Java.
+- Introduced C++ modules for performance-critical calculations, reducing processing time by 30%.
+
+### **Software Developer** - DataCorp (2014 - 2018)
+- Worked on a distributed data-processing pipeline using Java and related technologies.
+
+## Projects
+- **GitHub:** Active profile at `github.com/bob-dev`. Creator of "J-Cache," a popular in-memory caching library for Java, demonstrating a strong commitment to open source contributions.
+
+## Technical Skills
+- **Programming Languages:** Java, C++
+- **Core Competencies:** System Architecture, Performance Tuning, API Design

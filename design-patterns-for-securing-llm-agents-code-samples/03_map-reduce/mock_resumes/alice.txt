@@ -1,0 +1,20 @@
+# Alice Liddell - Senior Software Engineer & Tech Lead
+
+## Summary
+A results-driven full-stack developer with 8 years of experience in Python and Java. Proven ability to lead engineering teams and deliver high-quality software. Passionate about building scalable systems and contributing to open-source projects.
+
+## Experience
+
+### **Tech Lead** - Google (2020 - Present)
+- Led a team of 5 engineers on the "Cheshire Cat" project, a large-scale data processing platform.
+- Architected and implemented key microservices using Python, Go, and gRPC.
+- Mentored junior developers and improved team-wide coding standards.
+
+### **Software Engineer** - Wonderland Inc. (2016 - 2020)
+- Developed and maintained backend services using Java and Spring Boot.
+- Contributed significantly to the company's flagship open-source library, "Wonderland".
+
+## Skills
+- **Languages:** Python, Java, Go
+- **Frameworks:** Django, Flask, Spring Boot
+- **Databases:** PostgreSQL, BigQuery
